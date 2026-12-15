@@ -5,7 +5,7 @@
 | Tool | Purpose | Why |
 |---|---|---|
 | TypeScript (strict) | Language and type checking | Typed components and logic. |
-| React | UI | Widely known component model; the only runtime dependency. |
+| React | UI | Widely known component model; a runtime dependency. |
 | Vite + `@vitejs/plugin-react` | Dev server and production build | Fast builds, static output for Pages. |
 | Vitest + jsdom + Testing Library | Unit and component tests | Shares Vite's config; tests through the accessible DOM. |
 | Playwright (Chromium) | End-to-end tests | Real browser against the production build. |

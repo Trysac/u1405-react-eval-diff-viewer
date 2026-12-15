@@ -14,9 +14,9 @@ for (const route of routes) {
   });
 }
 
-test("greets the submitted name", async ({ page }) => {
+test("loads sample runs and shows the diff summary", async ({ page }) => {
   await page.goto("./");
-  await page.getByLabel("Your name").fill("Ada");
-  await page.getByRole("button", { name: "Greet" }).click();
-  await expect(page.getByRole("status")).toHaveText("Hello, Ada!");
+  await page.getByText("Load sample runs").click();
+  await expect(page.getByText("improved: 1")).toBeVisible();
+  await expect(page.getByRole("status")).toContainText("Total cost delta");
 });
