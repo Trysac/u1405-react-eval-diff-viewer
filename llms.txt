@@ -1,13 +1,14 @@
 # @trysac/react-eval-diff-viewer
 
-> React viewer that compares two eval runs side by side: improved and regressed cases, cost, latency and filters Web app built with Vite, React and TypeScript, with a live demo on GitHub Pages. MIT.
+> React viewer that compares two eval runs side by side: improved and regressed cases, cost, latency and filters. Web app built with Vite, React and TypeScript, with a live demo on GitHub Pages. MIT.
 
 ## Docs
 
-- [README](README.md): problem, live demo and development commands
+- [README](README.md): problem, usage, public API and development commands
 - [AGENTS.md](AGENTS.md): commands, folder map, conventions and limits for contributors and agents
 - [Architecture](docs/ARCHITECTURE.md): modules, boundaries and the build
 - [Testing](docs/TESTING.md): unit, end-to-end, accessibility and Lighthouse gates
+- [Security](docs/SECURITY.md): threat model and limits
 - [Decisions](docs/decisions/0001-record-architecture-decisions.md): architecture decision records
 
 ## Optional
