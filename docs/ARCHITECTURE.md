@@ -11,7 +11,6 @@
 | `src/main.tsx` | Mounts the app into `#root` in `index.html`. |
 | `src/App.tsx` | The page: run loaders (file drop, file picker, URL), summary, filters and case table. |
 | `src/runs.ts` | Run model, validation (`parseRun`), diff (`diffRuns`), filters, tag listing, URL loading and bundled sample runs. |
-| `src/greet.ts` | Small pure greeting helper with its own test. |
 
 ## Boundaries
 

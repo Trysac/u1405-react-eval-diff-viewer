@@ -5,7 +5,6 @@
 - [Vitest](https://vitest.dev/) with jsdom and Testing Library runs the suites in `test/`.
 - `test/runs.test.ts` covers `parseRun` validation and error codes, `diffRuns` classification and deltas, `filterRows`, `allTags` and `loadRunFromUrl` with stubbed fetch.
 - `test/App.test.tsx` covers the page: loading samples, counts, status, tag and search filters, file loading and error alerts, drag and drop, and URL loading.
-- `test/greet.test.ts` covers the `greet` helper.
 - Coverage is collected with V8 (`@vitest/coverage-v8`) over `src/` (except `src/main.tsx`).
 - [Playwright](https://playwright.dev/) runs `e2e/` on Chromium against the production build (`vite preview`).
 - [axe-core](https://github.com/dequelabs/axe-core) scans every route in `e2e/routes.ts` (`e2e/a11y.spec.ts`).
